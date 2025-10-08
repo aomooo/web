@@ -1,0 +1,59 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+html,
+body {
+    height: 100%;
+}
+
+#app {
+    height: 100%;
+}
+
+/* 表格的样式 */
+.el-table {
+    background: transparent !important;
+}
+
+.el-table__body {
+    border-collapse: separate;
+    border-spacing: 0px 10px;
+}
+
+.el-table__header tr {
+    background: transparent !important;
+}
+
+.el-table__header th.el-table__cell {
+    background: transparent !important;
+}
+
+.el-table * {
+    border: none !important;
+}
+
+.el-table::before {
+    height: 0px !important;
+}
+
+.el-table__body td:first-child {
+    border-top-left-radius: 5px;
+    border-bottom-left-radius: 5px;
+}
+
+.el-table__body td:last-child {
+    border-top-right-radius: 5px;
+    border-bottom-right-radius: 5px;
+}
+
+
+/* 工作状态 */
+.job {
+    color: red;
+}
+
+.noJob {
+    color: rgb(56, 220, 56);
+}
